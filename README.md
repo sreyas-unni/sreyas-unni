@@ -16,7 +16,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 ## What I'm Working On
-- 📚 Striver A2Z DSA sheet — 1 problem daily
+- 📚 Striver A2Z DSA sheet 
 - 🤖 Deep Learning with PyTorch
 - 🔨 Building LLM and RAG projects
 
